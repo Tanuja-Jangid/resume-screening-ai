@@ -1,0 +1,1 @@
+export default function App(){return <h1>Resume Screening AI</h1>}
